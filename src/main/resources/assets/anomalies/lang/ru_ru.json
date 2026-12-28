@@ -1,0 +1,9 @@
+{
+  "item.anomalies.divinity_shard": "Осколок божественности",
+  "block.anomalies.divine_ooze": "Чёрная жидкость",
+  "item.anomalies.divine_ooze_bucket": "Ведро чёрной жидкости",
+  "effect.anomalies.dead_arm": "Отказавшая рука",
+  "command.anomalies.arm_off": "Правая рука отключена: %s",
+  "command.anomalies.arm_on": "Правая рука восстановлена: %s",
+  "fluid_type.anomalies.divine_ooze": "Чёрная жидкость"
+}

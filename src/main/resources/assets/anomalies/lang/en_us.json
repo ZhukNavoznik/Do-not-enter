@@ -1,0 +1,9 @@
+{
+  "item.anomalies.divinity_shard": "Divinity Shard",
+  "block.anomalies.divine_ooze": "Black Ooze",
+  "item.anomalies.divine_ooze_bucket": "Black Ooze Bucket",
+  "effect.anomalies.dead_arm": "Dead Arm",
+  "command.anomalies.arm_off": "Right arm disabled: %s",
+  "command.anomalies.arm_on": "Right arm restored: %s",
+  "fluid_type.anomalies.divine_ooze": "Black Ooze"
+}
