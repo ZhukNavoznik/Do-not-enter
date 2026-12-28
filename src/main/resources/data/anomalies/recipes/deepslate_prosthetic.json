@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DDD",
+    "DWD",
+    "DDD"
+  ],
+  "key": {
+    "D": {
+      "item": "minecraft:deepslate"
+    },
+    "W": {
+      "item": "anomalies:wooden_prosthetic"
+    }
+  },
+  "result": {
+    "item": "anomalies:deepslate_prosthetic"
+  }
+}

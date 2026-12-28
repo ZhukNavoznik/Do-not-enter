@@ -1,0 +1,20 @@
+{
+  "item.anomalies.divinity_shard": "Осколок божественности",
+  "block.anomalies.divine_ooze": "Чёрная жидкость",
+  "item.anomalies.divine_ooze_bucket": "Ведро чёрной жидкости",
+  "effect.anomalies.dead_arm": "Отказавшая рука",
+  "command.anomalies.arm_off": "Правая рука отключена: %s",
+  "command.anomalies.arm_on": "Правая рука восстановлена: %s",
+  "fluid_type.anomalies.divine_ooze": "Чёрная жидкость",
+  "itemGroup.anomalies": "Аномалии",
+  "item.anomalies.bone_saw": "Пила для ампутации",
+  "item.anomalies.wooden_prosthetic": "Деревянный протез",
+  "item.anomalies.deepslate_prosthetic": "Глубинносланцевый протез",
+  "item.anomalies.divine_prosthetic": "Божественный протез",
+  "message.anomalies.taken_off": "Протез снят",
+  "message.anomalies.healthy": "С рукой всё в порядке",
+  "message.anomalies.already": "Руки уже нет",
+  "message.anomalies.amputated": "Рука отрезана",
+  "message.anomalies.need_amputation": "Сначала нужно отрезать руку",
+  "message.anomalies.worn": "Протез надет"
+}

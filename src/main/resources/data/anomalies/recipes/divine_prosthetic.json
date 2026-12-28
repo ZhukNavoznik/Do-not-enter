@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "anomalies:deepslate_prosthetic"
+    },
+    {
+      "item": "anomalies:divinity_shard"
+    }
+  ],
+  "result": {
+    "item": "anomalies:divine_prosthetic"
+  }
+}
